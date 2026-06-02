@@ -6,6 +6,7 @@ import htmlLogo from "../images/html.png";
 import cssLogo from "../images/css.png";
 import jsLogo from "../images/js.png";
 import reactLogo from "../images/react.png";
+import expresslogo from "../images/express.png";
 import nodelogo from "../images/nodejs.png";
 import pythonlogo from "../images/python.png";
 import gitlogo from "../images/git.png";
@@ -92,7 +93,7 @@ function Home() {
 
           <button className="home_visitsitelink">
             <a
-              href="https://drive.google.com/file/d/1gv93acSBJZpgzGcKPHX2ksoyECzhvyqi/view?usp=drivesdk"
+              href="https://drive.google.com/file/d/1GOM7BgS3tsCIhv2gFXi_Fq0ifBVGXpZY/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
             >
@@ -124,6 +125,7 @@ function Home() {
             { logo: cssLogo, name: "CSS" },
             { logo: jsLogo, name: "JavaScript" },
             { logo: reactLogo, name: "React" },
+            { logo: expresslogo, name: "Express"},
             { logo: nodelogo, name: "NodeJS" },
             { logo: pythonlogo, name: "Python" },
             { logo: gitlogo, name: "Git" },

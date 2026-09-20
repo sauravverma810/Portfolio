@@ -21,15 +21,15 @@ const projects = [
     link: "https://shivalik-redesign-sooty.vercel.app/",
     github: "https://github.com/sauravverma810/shivalik-redesign",
   },
-  {
-    id: 3,
-    name: "Responsive Calculator",
-    type: "Frontend",
-    image: require("../images/calculator.jpeg"),
-    info: "A simple and responsive calculator web app built using HTML, CSS, and JavaScript. It performs basic arithmetic operations like addition, subtraction, and multiplication with a clean and user-friendly interface. The app is lightweight, easy to use, and works seamlessly across devices and screen sizes.",
-    link: "https://caculator-five.vercel.app/",
-    github: "https://github.com/sauravverma810/caculator",
-  },
+  // {
+  //   id: 3,
+  //   name: "Responsive Calculator",
+  //   type: "Frontend",
+  //   image: require("../images/calculator.jpeg"),
+  //   info: "A simple and responsive calculator web app built using HTML, CSS, and JavaScript. It performs basic arithmetic operations like addition, subtraction, and multiplication with a clean and user-friendly interface. The app is lightweight, easy to use, and works seamlessly across devices and screen sizes.",
+  //   link: "https://caculator-five.vercel.app/",
+  //   github: "https://github.com/sauravverma810/caculator",
+  // },
   {
     id: 4,
     name: "Image Gallery",
@@ -39,15 +39,15 @@ const projects = [
     link: "https://image-gallery-gamma-liart.vercel.app/",
     github: "https://github.com/sauravverma810/Task1-image-gallery",
   },
-  {
-    id: 5,
-    name: "Playing Cards UI",
-    type: "Frontend",
-    image: require("../images/playing.png"),
-    info: "A simple and clean Playing Card UI built using only HTML and CSS. This project displays responsive playing cards with smooth design, shadows, and proper suits. It is ideal for practicing front-end styling and layout techniques.",
-    link: "https://github.com/sauravverma810/Playing-Card",
-    github: "https://github.com/sauravverma810/Playing-Card",
-  },
+  // {
+  //   id: 5,
+  //   name: "Playing Cards UI",
+  //   type: "Frontend",
+  //   image: require("../images/playing.png"),
+  //   info: "A simple and clean Playing Card UI built using only HTML and CSS. This project displays responsive playing cards with smooth design, shadows, and proper suits. It is ideal for practicing front-end styling and layout techniques.",
+  //   link: "https://github.com/sauravverma810/Playing-Card",
+  //   github: "https://github.com/sauravverma810/Playing-Card",
+  // },
 ];
 
 function Project() {

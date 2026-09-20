@@ -21,6 +21,15 @@ const projects = [
     link: "https://shivalik-redesign-sooty.vercel.app/",
     github: "https://github.com/sauravverma810/shivalik-redesign",
   },
+  {
+    id: 3,
+    name: "URL Shortener",
+    type: "Full-Stack",
+    image: require("../images/url-shortener.png"),
+    info: "A full-stack URL shortening application built with React.js for the frontend and Node.js with Express for the backend. It allows users to create shortened URLs and redirects them to the original destinations.",
+    link: "https://url-shortener-app.vercel.app/",
+    github: "https://github.com/sauravverma810/url-shortener",
+  },
   // {
   //   id: 3,
   //   name: "Responsive Calculator",

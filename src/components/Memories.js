@@ -1,4 +1,3 @@
-```jsx
 import React from "react";
 import "../Css/Memories.css";
 
@@ -220,4 +219,3 @@ const MemoriesAndFriends = () => {
 };
 
 export default MemoriesAndFriends;
-```

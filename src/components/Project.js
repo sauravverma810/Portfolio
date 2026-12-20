@@ -21,35 +21,17 @@ const projects = [
     link: "https://shivalik-redesign-sooty.vercel.app/",
     github: "https://github.com/sauravverma810/shivalik-redesign",
   },
-  // {
-  //   id: 3,
-  //   name: "URL Shortener",
-  //   type: "Full-Stack",
-  //   image: require("../images/url-shortener.png"),
-  //   info: "A full-stack URL shortening application built with React.js for the frontend and Node.js with Express for the backend. It allows users to create shortened URLs and redirects them to the original destinations.",
-  //   link: "https://url-shortener-app.vercel.app/",
-  //   github: "https://github.com/sauravverma810/url-shortener",
-  // },
-  // {
-  //   id: 3,
-  //   name: "Responsive Calculator",
-  //   type: "Frontend",
-  //   image: require("../images/calculator.jpeg"),
-  //   info: "A simple and responsive calculator web app built using HTML, CSS, and JavaScript. It performs basic arithmetic operations like addition, subtraction, and multiplication with a clean and user-friendly interface. The app is lightweight, easy to use, and works seamlessly across devices and screen sizes.",
-  //   link: "https://caculator-five.vercel.app/",
-  //   github: "https://github.com/sauravverma810/caculator",
-  // },
-  {
-    id: 4,
-    name: "Image Gallery",
-    type: "Frontend",
-    image: require("../images/Gallery1.png"),
-    info: "This project is a fully responsive image gallery web application developed as part of my CodeAlpha Frontend Development Internship. It features category-based filtering, live search, animated image cards, and an interactive lightbox with navigation and download functionality. The UI is designed with a modern layout, smooth animations, and optimized performance for all screen sizes.",
-    link: "https://image-gallery-gamma-liart.vercel.app/",
-    github: "https://github.com/sauravverma810/Task1-image-gallery",
-  },
   {
     id: 3,
+    name: "Medixon",
+    type: "Full-Stack",
+    image: require("../images/Medixon.png"),
+    info: "A responsive hospital and healthcare website built with React.js, Vite, and Tailwind CSS. It includes Home, About, Services, and Contact pages along with sections for Centres of Excellence, Specialist Doctors, Hospital Stats, and a Find Office section. Patients can book appointments through a validated form (name, contact details, date, time, department, and health concern), and the data is stored in a Supabase database. Smooth Framer Motion scroll animations and a mobile-friendly layout complete the experience.",
+    link: "https://medixon-six.vercel.app/", // TODO: replace with live Vercel/Netlify link once deployed
+    github: "https://github.com/sauravverma810/Medixon",
+  },
+  {
+    id: 4,
     name: "URL Shortener",
     type: "Full-Stack",
     image: require("../images/url-shortener.png"),
@@ -57,15 +39,15 @@ const projects = [
     link: "https://url-shortener-app.vercel.app/",
     github: "https://github.com/sauravverma810/url-shortener",
   },
-  // {
-  //   id: 5,
-  //   name: "Playing Cards UI",
-  //   type: "Frontend",
-  //   image: require("../images/playing.png"),
-  //   info: "A simple and clean Playing Card UI built using only HTML and CSS. This project displays responsive playing cards with smooth design, shadows, and proper suits. It is ideal for practicing front-end styling and layout techniques.",
-  //   link: "https://github.com/sauravverma810/Playing-Card",
-  //   github: "https://github.com/sauravverma810/Playing-Card",
-  // },
+  {
+    id: 5,
+    name: "Playing Cards UI",
+    type: "Frontend",
+    image: require("../images/playing.png"),
+    info: "A simple and clean Playing Card UI built using only HTML and CSS. This project displays responsive playing cards with smooth design, shadows, and proper suits. It is ideal for practicing front-end styling and layout techniques.",
+    link: "https://playing-card.vercel.app/",
+    github: "https://github.com/sauravverma810/Playing-Card",
+  },
 ];
 
 function Project() {
@@ -73,7 +55,6 @@ function Project() {
     <div className="Projectsection">
       {projects.map((project) => (
         <div className="projectcard" key={project.id}>
-          
           {/* Project Image */}
           <div className="projectimage">
             <img src={project.image} alt={project.name} />
@@ -86,9 +67,7 @@ function Project() {
           </div>
 
           {/* Project Type Badge */}
-          <div className="projecttype">
-            {project.type} Project
-          </div>
+          <div className="projecttype">{project.type} Project</div>
 
           {/* Buttons */}
           <div className="buttonssection">
@@ -110,7 +89,6 @@ function Project() {
               GitHub <FaGithub />
             </a>
           </div>
-
         </div>
       ))}
     </div>
@@ -118,4 +96,3 @@ function Project() {
 }
 
 export default Project;
-
